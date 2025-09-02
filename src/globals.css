@@ -99,3 +99,37 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Custom styles for screenplay elements */
+.ProseMirror {
+  min-height: 100%; /* Ensure editor takes full height */
+}
+
+.ProseMirror p {
+  margin-bottom: 0.5rem; /* Default spacing for paragraphs */
+  line-height: 1.4;
+}
+
+.ProseMirror .scene-heading {
+  @apply font-bold uppercase mt-6 mb-2;
+}
+
+.ProseMirror .action {
+  @apply mt-4 mb-4;
+}
+
+.ProseMirror .character {
+  @apply text-center uppercase font-semibold mt-6 mb-1;
+}
+
+.ProseMirror .dialogue {
+  @apply ml-16 mr-16 mt-1 mb-1; /* Indent dialogue */
+}
+
+.ProseMirror .parenthetical {
+  @apply ml-12 mr-12 text-sm italic mt-0 mb-0; /* Indent and italicize parentheticals */
+}
+
+.ProseMirror .transition {
+  @apply text-right uppercase font-bold mt-6 mb-6;
+}
