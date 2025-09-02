@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { SidebarNav } from "./SidebarNav";
 import { useState } from "react";
+import { ModeToggle } from "../mode-toggle";
 
 export function Header() {
   const [isSheetOpen, setIsSheetOpen] = useState(false);
@@ -32,7 +33,9 @@ export function Header() {
             MindPaperScreen
           </Link>
         </div>
-        {/* Desktop navigation can go here if needed, or remain in MainLayout */}
+        <div className="flex items-center space-x-4">
+          <ModeToggle />
+        </div>
       </div>
     </header>
   );

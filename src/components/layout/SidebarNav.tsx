@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import { Home, Users, MapPin } from "lucide-react";
+import { Home, Users, MapPin, Folder, BookText, History } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface SidebarNavProps extends React.HTMLAttributes<HTMLElement> {
@@ -15,6 +15,11 @@ export function SidebarNav({ className, isMobile = false, onLinkClick, ...props 
       icon: <Home className="mr-2 h-4 w-4" />,
     },
     {
+      title: "Project Navigator",
+      href: "/project-navigator",
+      icon: <Folder className="mr-2 h-4 w-4" />,
+    },
+    {
       title: "Characters",
       href: "/characters",
       icon: <Users className="mr-2 h-4 w-4" />,
@@ -23,6 +28,21 @@ export function SidebarNav({ className, isMobile = false, onLinkClick, ...props 
       title: "Scenes",
       href: "/scenes",
       icon: <MapPin className="mr-2 h-4 w-4" />,
+    },
+    {
+      title: "Locations",
+      href: "/locations",
+      icon: <MapPin className="mr-2 h-4 w-4" />,
+    },
+    {
+      title: "Notes",
+      href: "/notes",
+      icon: <BookText className="mr-2 h-4 w-4" />,
+    },
+    {
+      title: "Workflow History",
+      href: "/workflow-history",
+      icon: <History className="mr-2 h-4 w-4" />,
     },
   ];
 
